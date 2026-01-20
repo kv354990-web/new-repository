@@ -1,0 +1,45 @@
+*{
+    margin:0px;
+padding:0px;
+box-sizing:border-box;
+font-size:x-large;
+}
+
+body{height:100vh;
+    display:flex;
+    background: linear-gradient(to right, #74ebd5, #9face6);
+    justify-content: center;
+    align-items:center;
+}
+
+.weather-card{
+    background-color:white;
+    width:300px;
+    padding:15px;
+    border-radius:15px;
+    text-align:centre;
+    box-shadow:0 10px 25px;
+}
+.city{
+    font-size:48px;
+    margin-bottom:10px;
+    text-align: center;
+}
+div{text-align:center}
+
+img{
+    width:80px;
+    margin-bottom:10px;
+}
+h1{
+    font-size:48px;
+    margin:10px;
+}
+
+.details{display:flex;
+    justify-content:space-between;
+    margin-top:10px;
+}
+.details div{
+    text-align:center;
+}
